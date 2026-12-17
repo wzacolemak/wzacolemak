@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img width="400" align="top" src="./metrics.left.svg?v=202612161148" alt="GitHub overview" />
+  <img width="400" align="top" src="./metrics.left.svg?v=202612170612" alt="GitHub overview" />
   &emsp;
-  <img width="400" align="top" src="./metrics.right.svg?v=202612161148" alt="Profile highlights and featured projects" />
+  <img width="400" align="top" src="./metrics.right.svg?v=202612170612" alt="Profile highlights and featured projects" />
 </p>
