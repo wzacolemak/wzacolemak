@@ -37,13 +37,13 @@
   <circle cx="30" cy="137" r="4" fill="#0969da" /><text class="strong" x="42" y="142">129 commits</text>
   <circle cx="178" cy="137" r="4" fill="#8250df" /><text class="strong" x="190" y="142">15 pull requests</text>
   <circle cx="348" cy="137" r="4" fill="#1a7f37" /><text class="strong" x="360" y="142">22 issues</text>
-  <circle cx="30" cy="166" r="4" fill="#bf8700" /><text class="strong" x="42" y="171">14 commented items</text>
+  <circle cx="30" cy="166" r="4" fill="#bf8700" /><text class="strong" x="42" y="171">15 commented items</text>
   <circle cx="178" cy="166" r="4" fill="#57606a" /><text class="strong" x="190" y="171">0 reviews</text>
 
   <line class="rule" x1="24" y1="194" x2="456" y2="194" />
   <text class="heading" x="24" y="224">Community stats</text>
   <circle cx="30" cy="249" r="4" fill="#1f883d" /><text class="strong" x="42" y="254">2 organizations</text>
-  <circle cx="178" cy="249" r="4" fill="#0969da" /><text class="strong" x="190" y="254">9 following</text>
+  <circle cx="178" cy="249" r="4" fill="#0969da" /><text class="strong" x="190" y="254">10 following</text>
   <circle cx="321" cy="249" r="4" fill="#bf8700" /><text class="strong" x="333" y="254">38 starred</text>
   <circle cx="30" cy="278" r="4" fill="#8250df" /><text class="strong" x="42" y="283">1 watching</text>
   <circle cx="178" cy="278" r="4" fill="#57606a" /><text class="strong" x="190" y="283">6 followers</text>
